@@ -1,56 +1,31 @@
 # Dean Lofts
 
-**Software Engineer / DevOps Engineer / Cloud Architect**  
-Melbourne, Australia  
+**DevOps engineer, open-source builder and music producer in Melbourne, Australia.**
 
-[fm.loftwah.com](https://fm.loftwah.com) • [LinkedIn](https://linkedin.com/in/deanlofts) • [pizza.deanlofts.xyz](https://pizza.deanlofts.xyz) • [loftwah/react-pizza-demo](https://github.com/loftwah/react-pizza-demo)
+![Illustration of a terminal monitor and music sampler connected by an orange cable](assets/loftwah-workbench.webp)
 
----
+I like the part between “the patch works on my machine” and “someone else can run it and trust the result”. I’ve worked in AWS infrastructure, Ruby on Rails and delivery automation. Lately I’ve been building with TypeScript, Cloudflare Workers and coding agents, making music, and learning to explain technical work on film.
 
-## About
+[Try App Composer](https://composer.loftwah.com/) · [Watch the films](#watch-and-try) · [Listen on LoftwahFM](https://fm.loftwah.com/) · [LinkedIn](https://www.linkedin.com/in/deanlofts/)
 
-DevOps Engineer and Cloud Architect specialising in **AWS, Ruby on Rails, and infrastructure automation**. Expert in designing resilient cloud environments and building developer-centric platforms that merge **DevOps, AI, and creative automation**.  
+## On my workbench
 
-Known for delivering clean, observable systems with **structured logging, telemetry, and composable CI/CD pipelines**. Creator of **LoftwahFM** — a project showcasing innovation in analytics and AI-generated media.  
+- **App Composer** helps people build and run apps with the agents they already use. I’m interested in how you keep the source, test result, review and release connected. [Try it](https://composer.loftwah.com/) · [App Composer source](https://github.com/loftwah/app-composer)
+- **Media Studio** is where I work on creative briefs, shots and edits. Keeping track of which source and cut produced an export is an engineering problem I enjoy. [Open the studio](https://media.loftwah.com/) · [Media Studio source](https://github.com/loftwah/composer-media-studio)
+- **Prints Desktop** is a native workspace for comparing, reviewing and exporting artwork. [See the app](https://prints.loftwah.com/) · [Prints Desktop source](https://github.com/loftwah/prints-desktop)
+- **Foilbury** is a collectible-card cabinet and game. It gives me a reason to build things like scoped agent commands for a real creative workflow. [Browse Foilbury](https://foilbury.loftwah.com/) · [Foilbury source](https://github.com/loftwah/card-collector-bot)
+- **LoftwahFM** is where I release music and music videos, build radio features and experiment with sound. [Listen](https://fm.loftwah.com/)
 
----
+## Watch and try
 
-## Highlights
+[![Cover for the technical films. AI writes fast. Can CI keep up?](assets/depot-films-cover.webp)](https://composer.loftwah.com/articles/depot-agent-feedback-loop)
 
-- **[LoftwahFM](https://fm.loftwah.com):** AI-powered streaming radio and generative music platform blending beats, voice, and automation.  
-- **[NASA Open MCT PR #5520](https://github.com/nasa/openmct/pull/5520):** Contributed Playwright test automation improving end-to-end reliability.  
-- **AWS Infrastructure Delivery:** Architected a redundant multi-region streaming solution (EC2 + ECS) in under 72 hours to meet a CEO directive.  
+**[Depot and the feedback loop for coding agents](https://composer.loftwah.com/articles/depot-agent-feedback-loop)** is my first pair of films in this style. Part One pairs a local fail–fix example with official Depot footage. Part Two uses real App Composer Share footage to sketch an illustrative rollout. The article links the fixture you can break and fix yourself. [Watch the films and run the example](https://composer.loftwah.com/articles/depot-agent-feedback-loop#series-resources) · [Independent educator lab](https://github.com/loftwah/depot-educator-lab/blob/main/docs/START_HERE.md)
 
----
+## More open source
 
-## Technical Stack
+- **[Linux for Pirates](https://github.com/loftwah/linux-for-pirates)** is a hands-on Linux book with a pirate theme.
+- **[NASA Open MCT](https://github.com/nasa/openmct/pull/5520)** includes a merged contribution I made to its Playwright end-to-end tests.
+- **[React pizza demo](https://github.com/loftwah/react-pizza-demo)** is a smaller project you can [try in the browser](https://pizza.deanlofts.xyz/).
 
-- **Cloud / Infra:**  
-  AWS (ECS, Fargate, S3, RDS, CloudWatch), Terraform, Docker, GitHub Actions  
-
-- **Languages:**  
-  Ruby, TypeScript, Shell  
-
-- **Frameworks:**  
-  Ruby on Rails, Kamal  
-
-- **Observability:**  
-  Structured Logging (Axiom), CloudWatch, Grafana, Prometheus  
-
-- **Databases:**  
-  PostgreSQL, Redis  
-
-- **Security:**  
-  Tailscale, IAM, CompTIA Security+  
-
----
-
-## Certifications
-
-- [AWS Certified Solutions Architect – Professional](https://www.credly.com/badges/c97a35fc-ba6b-427a-b521-19b9ab28cfdb/linked_in_profile)  
-- [HashiCorp Certified: Terraform Associate (003)](https://www.credly.com/badges/0e437888-1deb-4a2d-8b82-cefb6b87b35d/public_url)  
-- CompTIA Security+  
-
----
-
-- 🎧 [LoftwahFM](https://fm.loftwah.com)  
+I’ve earned [AWS Certified Solutions Architect – Professional](https://www.credly.com/badges/c97a35fc-ba6b-427a-b521-19b9ab28cfdb/linked_in_profile), [HashiCorp Terraform Associate (003)](https://www.credly.com/badges/0e437888-1deb-4a2d-8b82-cefb6b87b35d/public_url) and CompTIA Security+.
