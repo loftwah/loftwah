@@ -20,7 +20,7 @@ I like the part between “the patch works on my machine” and “someone else 
 
 [![Cover for the technical films. AI writes fast. Can CI keep up?](assets/depot-films-cover.webp)](https://composer.loftwah.com/articles/depot-agent-feedback-loop)
 
-**[Depot and the feedback loop for coding agents](https://composer.loftwah.com/articles/depot-agent-feedback-loop)** is my first pair of films in this style. Part One pairs a local fail–fix example with official Depot footage. Part Two uses real App Composer Share footage to sketch an illustrative rollout. The article links the fixture you can break and fix yourself. [Watch the films and run the example](https://composer.loftwah.com/articles/depot-agent-feedback-loop#series-resources) · [Independent educator lab](https://github.com/loftwah/depot-educator-lab/blob/main/docs/START_HERE.md)
+**[Depot and the feedback loop for coding agents](https://composer.loftwah.com/articles/depot-agent-feedback-loop)** is my first pair of films in this style. Part One pairs a local fail–fix example with official Depot footage. Part Two uses real App Composer Share footage to sketch an illustrative rollout. The article links the fixture you can break and fix yourself. [Watch the films](https://composer.loftwah.com/articles/depot-agent-feedback-loop#part-one) · [Run the local example](https://composer.loftwah.com/articles/depot-agent-feedback-loop#try-the-fixture) · [Copy the agent prompt](https://composer.loftwah.com/articles/depot-agent-feedback-loop#article-agent-prompt) · [Independent educator lab](https://github.com/loftwah/depot-educator-lab/blob/main/docs/START_HERE.md)
 
 ## More open source
 
