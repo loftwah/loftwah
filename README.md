@@ -6,7 +6,7 @@
 
 I like the part between “the patch works on my machine” and “someone else can run it and trust the result”. I’ve worked in AWS infrastructure, Ruby on Rails and delivery automation. Lately I’ve been building with TypeScript, Cloudflare Workers and coding agents, making music, and learning to explain technical work on film.
 
-[About me](https://loftwah.com/dean/) · [Try App Composer](https://composer.loftwah.com/) · [Watch the films](#watch-and-try) · [Listen on LoftwahFM](https://fm.loftwah.com/) · [LinkedIn](https://www.linkedin.com/in/deanlofts/)
+[About me](https://loftwah.com/dean/) · [All my links on Linkarooie](https://composer.loftwah.com/showcase/) · [Try App Composer](https://composer.loftwah.com/) · [Watch the films](#watch-and-try) · [Listen on LoftwahFM](https://fm.loftwah.com/) · [LinkedIn](https://www.linkedin.com/in/deanlofts/)
 
 ## On my workbench
 
