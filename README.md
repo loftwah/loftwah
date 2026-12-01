@@ -1,4 +1,4 @@
-# Dean Lofts
+# Dean Lofts (Loftwah)
 
 **DevOps engineer, open-source builder and music producer in Melbourne, Australia.**
 
@@ -6,7 +6,7 @@
 
 I like the part between “the patch works on my machine” and “someone else can run it and trust the result”. I’ve worked in AWS infrastructure, Ruby on Rails and delivery automation. Lately I’ve been building with TypeScript, Cloudflare Workers and coding agents, making music, and learning to explain technical work on film.
 
-[Try App Composer](https://composer.loftwah.com/) · [Watch the films](#watch-and-try) · [Listen on LoftwahFM](https://fm.loftwah.com/) · [LinkedIn](https://www.linkedin.com/in/deanlofts/)
+[About me](https://loftwah.com/dean/) · [Try App Composer](https://composer.loftwah.com/) · [Watch the films](#watch-and-try) · [Listen on LoftwahFM](https://fm.loftwah.com/) · [LinkedIn](https://www.linkedin.com/in/deanlofts/)
 
 ## On my workbench
 
@@ -14,9 +14,11 @@ I like the part between “the patch works on my machine” and “someone else 
 - **Media Studio** is where I work on creative briefs, shots and edits. Keeping track of which source and cut produced an export is an engineering problem I enjoy. [Open the studio](https://media.loftwah.com/) · [Media Studio source](https://github.com/loftwah/composer-media-studio)
 - **Prints Desktop** is a native workspace for comparing, reviewing and exporting artwork. [See the app](https://prints.loftwah.com/) · [Prints Desktop source](https://github.com/loftwah/prints-desktop)
 - **Foilbury** is a collectible-card cabinet and game. It gives me a reason to build things like scoped agent commands for a real creative workflow. [Browse Foilbury](https://foilbury.loftwah.com/) · [Foilbury source](https://github.com/loftwah/card-collector-bot)
-- **LoftwahFM** is where I release music and music videos, build radio features and experiment with sound. [Listen](https://fm.loftwah.com/)
+- **LoftwahFM** is where I release music and music videos, build radio features and experiment with sound. I also produce and mix records as **Loftwah The Beatsmiff**. [Listen on LoftwahFM](https://fm.loftwah.com/) · [Mix credit on JR.’s *Such Iz Life 2*](https://69records.bandcamp.com/album/such-iz-life-2)
 
 ## Watch and try
+
+**[Can a Cloudflare Durable Object run DOOM?](https://composer.loftwah.com/doom-edge)** Our first run delivered 387 frames of the same picture. The film shows how we fixed the game clock and got DOOM moving inside a Linux guest. You can watch the unedited gameplay, inspect the traces and run the experiment locally.
 
 [![Cover for the technical films. AI writes fast. Can CI keep up?](assets/depot-films-cover.webp)](https://composer.loftwah.com/articles/depot-agent-feedback-loop)
 
