@@ -4,9 +4,9 @@
 
 ![Illustration of a terminal monitor and music sampler connected by an orange cable](assets/loftwah-workbench.webp)
 
-I like the part between “the patch works on my machine” and “someone else can run it and trust the result”. I’ve worked in AWS infrastructure, Ruby on Rails and delivery automation. Lately I’ve been building with TypeScript, Cloudflare Workers and coding agents, making music, and learning to explain technical work on film.
+I like the part between “the patch works on my machine” and “someone else can run it and trust the result”. I’ve worked in AWS infrastructure, Ruby on Rails and delivery automation. Lately I’ve been building with TypeScript, Cloudflare Workers and coding agents, making music, and learning to explain technical work on video.
 
-[About me](https://loftwah.com/dean/) · [All my links on Linkarooie](https://composer.loftwah.com/showcase/) · [Try App Composer](https://composer.loftwah.com/) · [Watch the films](#watch-and-try) · [Listen on LoftwahFM](https://fm.loftwah.com/) · [LinkedIn](https://www.linkedin.com/in/deanlofts/)
+[About me](https://loftwah.com/dean/) · [All my links on Linkarooie](https://composer.loftwah.com/showcase/) · [Try App Composer](https://composer.loftwah.com/) · [Videos](#watch-and-try) · [Listen on LoftwahFM](https://fm.loftwah.com/) · [LinkedIn](https://www.linkedin.com/in/deanlofts/)
 
 ## On my workbench
 
@@ -18,20 +18,20 @@ I like the part between “the patch works on my machine” and “someone else 
 
 ## Watch and try
 
-**[Film index on Maestro](https://composer.loftwah.com/share?view=films)** · One link for the series, captions and source material.
+[Watch all the videos on Maestro](https://composer.loftwah.com/share?view=films)
 
 - **Depot** · [Part 1: Built for the Way We Build Now](https://composer.loftwah.com/articles/depot-agent-feedback-loop#part-one) · [Part 2: From Customer Behaviour to Deployed Code](https://composer.loftwah.com/articles/depot-agent-feedback-loop#part-two)
 - **[App Composer platform tour](https://composer.loftwah.com/share/maestro-tour)** · How I build and run projects with coding agents.
 - **[Tinnitus Lab: Care Beyond the Appointment](https://composer.loftwah.com/tinnitus-lab/watch/)** · A research demo for the time between hearing appointments.
 - **[DOOM on Cloudflare](https://composer.loftwah.com/doom-edge#film)** · A working game inside a Cloudflare Durable Object.
 
-Coming up: a new Maestro founder film and a film about [the Pangram authorship research](https://composer.loftwah.com/share/authorship-research).
+I’m working on a new Maestro video and one about [the Pangram authorship research](https://composer.loftwah.com/share/authorship-research).
 
-**[Can a Cloudflare Durable Object run DOOM?](https://composer.loftwah.com/doom-edge)** Our first run delivered 387 frames of the same picture. The film shows how we fixed the game clock and got DOOM moving inside a Linux guest. You can watch the unedited gameplay, inspect the traces and run the experiment locally.
+Our first DOOM run delivered 387 frames of the same picture. We fixed the game clock and got DOOM moving inside a Linux guest. [Watch the unedited gameplay, inspect the traces and run the experiment locally](https://composer.loftwah.com/doom-edge).
 
-[![Cover for the technical films. AI writes fast. Can CI keep up?](assets/depot-films-cover.webp)](https://composer.loftwah.com/articles/depot-agent-feedback-loop)
+[![Depot video cover. AI writes fast. Can CI keep up?](assets/depot-films-cover.webp)](https://composer.loftwah.com/articles/depot-agent-feedback-loop)
 
-**[Depot and the feedback loop for coding agents](https://composer.loftwah.com/articles/depot-agent-feedback-loop)** is my first pair of films in this style. Part One pairs a local fail–fix example with official Depot footage. Part Two uses real App Composer Share footage to sketch an illustrative rollout. The article links the fixture you can break and fix yourself. [Watch the films](https://composer.loftwah.com/articles/depot-agent-feedback-loop#part-one) · [Run the local example](https://composer.loftwah.com/articles/depot-agent-feedback-loop#try-the-fixture) · [Copy the agent prompt](https://composer.loftwah.com/articles/depot-agent-feedback-loop#article-agent-prompt) · [Independent educator lab](https://github.com/loftwah/depot-educator-lab/blob/main/docs/START_HERE.md)
+The [Depot videos](https://composer.loftwah.com/articles/depot-agent-feedback-loop) were my first two in this format. In Part 1, I break and fix a local build alongside official Depot footage. In Part 2, I use App Composer Share to sketch how a rollout could work. [Run the local example](https://composer.loftwah.com/articles/depot-agent-feedback-loop#try-the-fixture) · [Copy the agent prompt](https://composer.loftwah.com/articles/depot-agent-feedback-loop#article-agent-prompt) · [Independent educator lab](https://github.com/loftwah/depot-educator-lab/blob/main/docs/START_HERE.md)
 
 ## More open source
 
