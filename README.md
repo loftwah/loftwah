@@ -18,6 +18,15 @@ I like the part between “the patch works on my machine” and “someone else 
 
 ## Watch and try
 
+**[Film index on Maestro](https://composer.loftwah.com/share?view=films)** · One link for the series, captions and source material.
+
+- **Depot** · [Part 1: Built for the Way We Build Now](https://composer.loftwah.com/articles/depot-agent-feedback-loop#part-one) · [Part 2: From Customer Behaviour to Deployed Code](https://composer.loftwah.com/articles/depot-agent-feedback-loop#part-two)
+- **[App Composer platform tour](https://composer.loftwah.com/share/maestro-tour)** · How I build and run projects with coding agents.
+- **[Tinnitus Lab: Care Beyond the Appointment](https://composer.loftwah.com/tinnitus-lab/watch/)** · A research demo for the time between hearing appointments.
+- **[DOOM on Cloudflare](https://composer.loftwah.com/doom-edge#film)** · A working game inside a Cloudflare Durable Object.
+
+Coming up: a new Maestro founder film and a film about [the Pangram authorship research](https://composer.loftwah.com/share/authorship-research).
+
 **[Can a Cloudflare Durable Object run DOOM?](https://composer.loftwah.com/doom-edge)** Our first run delivered 387 frames of the same picture. The film shows how we fixed the game clock and got DOOM moving inside a Linux guest. You can watch the unedited gameplay, inspect the traces and run the experiment locally.
 
 [![Cover for the technical films. AI writes fast. Can CI keep up?](assets/depot-films-cover.webp)](https://composer.loftwah.com/articles/depot-agent-feedback-loop)
