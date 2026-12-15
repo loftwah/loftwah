@@ -1,42 +1,39 @@
-# Dean Lofts (Loftwah)
+# G’day, I’m Dean Lofts
 
-**DevOps engineer, open-source builder and music producer in Melbourne, Australia.**
+Most people online know me as **Loftwah**. I’m a DevOps engineer and music producer in Melbourne, Australia.
 
-![Illustration of a terminal monitor and music sampler connected by an orange cable](assets/loftwah-workbench.webp)
+Send your AI a link to [Maestro](https://composer.loftwah.com/) and ask it to convince you **not** to use it. I built it. I reckon you’ll learn more about which bits you actually need that way.
 
-I like the part between “the patch works on my machine” and “someone else can run it and trust the result”. I’ve worked in AWS infrastructure, Ruby on Rails and delivery automation. Lately I’ve been building with TypeScript, Cloudflare Workers and coding agents, making music, and learning to explain technical work on video.
+I’m looking for **remote work in developer advocacy or developer education**. I’d like to get on a call with someone, see where they’re stuck and build something with them that we can show the next person.
 
-[About me](https://loftwah.com/dean/) · [All my links on Linkarooie](https://composer.loftwah.com/showcase/) · [Try App Composer](https://composer.loftwah.com/) · [Videos](#watch-and-try) · [Listen on LoftwahFM](https://fm.loftwah.com/) · [LinkedIn](https://www.linkedin.com/in/deanlofts/)
+[<img src="assets/developer-advocate.jpg" width="49%" alt="Watch my four-minute film about developer advocacy">](https://composer.loftwah.com/articles/developer-advocate-2027#watch) [<img src="assets/raz-interview.jpg" width="49%" alt="Levi builds the plumbing. Loftwah builds the fun stuff. An interview by Raz.">](https://composer.loftwah.com/articles/raz)
 
-## On my workbench
+[Watch the film](https://composer.loftwah.com/articles/developer-advocate-2027#watch) · [Read or listen to Raz’s interview](https://composer.loftwah.com/articles/raz) · [Get in touch](https://www.linkedin.com/in/deanlofts/)
 
-- **App Composer** helps people build and run apps with the agents they already use. I’m interested in how you keep the source, test result, review and release connected. [Try it](https://composer.loftwah.com/) · [App Composer source](https://github.com/loftwah/app-composer)
-- **Media Studio** is where I work on creative briefs, shots and edits. Keeping track of which source and cut produced an export is an engineering problem I enjoy. [Open the studio](https://media.loftwah.com/) · [Media Studio source](https://github.com/loftwah/composer-media-studio)
-- **Prints Desktop** is a native workspace for comparing, reviewing and exporting artwork. [See the app](https://prints.loftwah.com/) · [Prints Desktop source](https://github.com/loftwah/prints-desktop)
-- **Foilbury** is a collectible-card cabinet and game. It gives me a reason to build things like scoped agent commands for a real creative workflow. [Browse Foilbury](https://foilbury.loftwah.com/) · [Foilbury source](https://github.com/loftwah/card-collector-bot)
-- **LoftwahFM** is where I release music and music videos, build radio features and experiment with sound. I also produce and mix records as **Loftwah The Beatsmiff**. [Listen on LoftwahFM](https://fm.loftwah.com/) · [Mix credit on JR.’s *Such Iz Life 2*](https://69records.bandcamp.com/album/such-iz-life-2)
+## Try this on your own project
 
-## Watch and try
+Open the repo for your website and ask your coding agent this.
 
-[Watch all the videos on Maestro](https://composer.loftwah.com/share?view=films)
+> I fixed a typo on the website. My pull request was merged an hour ago. What has to happen before I can see the fix? Show me which files you checked. Don’t run anything or change any files.
 
-- **Depot** · [Part 1: Built for the Way We Build Now](https://composer.loftwah.com/articles/depot-agent-feedback-loop#part-one) · [Part 2: From Customer Behaviour to Deployed Code](https://composer.loftwah.com/articles/depot-agent-feedback-loop#part-two)
-- **[App Composer platform tour](https://composer.loftwah.com/share/maestro-tour)** · How I build and run projects with coding agents.
-- **[Tinnitus Lab: Care Beyond the Appointment](https://composer.loftwah.com/tinnitus-lab/watch/)** · A research demo for the time between hearing appointments.
-- **[DOOM on Cloudflare](https://composer.loftwah.com/doom-edge#film)** · A working game inside a Cloudflare Durable Object.
+On Maestro, the first question I’d ask is whether anyone’s [run the deployment](https://github.com/loftwah/app-composer/blob/main/scripts/deploy.mjs) yet.
 
-I’m working on a new Maestro video and one about [the Pangram authorship research](https://composer.loftwah.com/share/authorship-research).
+Check the answer against your last release. If you had to ask someone what happened next, that’s the bit I’d add to the guide.
 
-Our first DOOM run delivered 387 frames of the same picture. We fixed the game clock and got DOOM moving inside a Linux guest. [Watch the unedited gameplay, inspect the traces and run the experiment locally](https://composer.loftwah.com/doom-edge).
+## We got 387 frames out of DOOM
 
-[![Depot video cover. AI writes fast. Can CI keep up?](assets/depot-films-cover.webp)](https://composer.loftwah.com/articles/depot-agent-feedback-loop)
+They were all the same picture. The frame rate was better when it wasn’t working.
 
-The [Depot videos](https://composer.loftwah.com/articles/depot-agent-feedback-loop) were my first two in this format. In Part 1, I break and fix a local build alongside official Depot footage. In Part 2, I use App Composer Share to sketch how a rollout could work. [Run the local example](https://composer.loftwah.com/articles/depot-agent-feedback-loop#try-the-fixture) · [Copy the agent prompt](https://composer.loftwah.com/articles/depot-agent-feedback-loop#article-agent-prompt) · [Independent educator lab](https://github.com/loftwah/depot-educator-lab/blob/main/docs/START_HERE.md)
+[Watch it run inside a Cloudflare Durable Object](https://composer.loftwah.com/doom-edge). You can see the unedited gameplay, check the traces and run the experiment yourself.
 
-## More open source
+## Three days later, Bilal was writing the guide
 
-- **[Linux for Pirates](https://github.com/loftwah/linux-for-pirates)** is a hands-on Linux book with a pirate theme.
-- **[NASA Open MCT](https://github.com/nasa/openmct/pull/5520)** includes a merged contribution I made to its Playwright end-to-end tests.
-- **[React pizza demo](https://github.com/loftwah/react-pizza-demo)** is a smaller project you can [try in the browser](https://pizza.deanlofts.xyz/).
+When I was an EddieHub ambassador, I helped [Bilal Khan with his first pull request to LinkFree](https://github.com/EddieHubCommunity/BioDrop/pull/3600). Three days later he [sent another one](https://github.com/EddieHubCommunity/BioDrop/pull/3763/files) with the video we made together and a guide he’d written for the next person.
 
-I’ve earned [AWS Certified Solutions Architect – Professional](https://www.credly.com/badges/c97a35fc-ba6b-427a-b521-19b9ab28cfdb/linked_in_profile), [HashiCorp Terraform Associate (003)](https://www.credly.com/badges/0e437888-1deb-4a2d-8b82-cefb6b87b35d/public_url) and CompTIA Security+.
+We ended up working on [Linux for Pirates](https://linuxforpirates.deanlofts.xyz/) together too. [Bilal wrote the bit about IP addresses](https://github.com/loftwah/linux-for-pirates/pull/71).
+
+## I make beats too
+
+I produce music as **Loftwah The Beatsmiff**. Rob Shaker and I [mixed an album for JR.](https://69records.bandcamp.com/album/such-iz-life-2) I also built [LoftwahFM](https://fm.loftwah.com/), so now I’ve got a radio station to play my music on.
+
+[More of my work](https://loftwah.com/dean/) · [Speaker kit](https://loftwah.com/dean/#speaker-bio) · [@loftwah on X](https://x.com/loftwah)
